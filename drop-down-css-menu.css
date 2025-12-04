@@ -1,0 +1,52 @@
+.navbutton {
+  background-color: #6b7d5c;
+  padding: 10px 10px;
+  font-weight: 500;
+  font-size: 1rem;
+  border-radius: 10px 0px;
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.3);
+  margin-left: 15px; /* space between main menu buttons */
+  border: 0.25px solid #faf8f3;
+  text-align: center;
+  display: inline-block;
+  position: relative;
+}
+
+/* Dropdown box (hidden by default) */
+.dropdown-box {
+  display: none;
+  position: absolute;
+  z-index: 99;
+  top: calc(100% + 4px); /* distance between button and dropdown */
+  left: 0;
+  background: transparent; /* ❌ removes the white background */
+  box-shadow: none; /* ❌ removes the unwanted white rectangle shadow */
+  padding: 0; /* ❌ removes extra spacing around items */
+  margin: 0;
+  margin-left: -25px;
+}
+
+/* Show dropdown on hover */
+.navbutton:hover .dropdown-box {
+  width: max-content; /* adapts to longest item */
+  min-width: 100%;
+  white-space: nowrap;
+  display: block;
+}
+
+/* Dropdown items (keep their own style!) */
+.dropdown-box .navbutton {
+  background-color: #c8e6c9;
+  display: block;
+  padding: 10px 15px;
+  white-space: nowrap;
+  border: 0.25px solid #faf8f3; /* ✅ restores border formatting */
+  border-radius: 10px 0px;
+  margin-top: 4px; /* adds distance between dropdown items */
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Optional hover effect for dropdown items */
+.dropdown-box .navbutton:hover {
+  background-color: #b5d7b7;
+}
